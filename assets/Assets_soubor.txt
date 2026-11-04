@@ -1,0 +1,1 @@
+Zde by neměli být žádné soubory jenom samy o sobě, všechny by měli být organizované v podsložkách

@@ -1,0 +1,5 @@
+Zde je popis všech, kdo na projektu pracoval/má pracovat a na čem:
+- Onrulin, ten kdo programuje a vlastní repo
+- Frezman, ten kdo dělá obrázky a misc. věci
+- Pankarotka, ten kdo dělá příběh a nic moc technického, ale stále se velmi hodí
+Více přidáme časem.
