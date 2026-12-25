@@ -1,0 +1,20 @@
+# Dependencies
+/node_modules
+/.pnpm-lock.yaml
+/.yarn-cache
+
+# Build artifacts
+/dist
+/build
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local tools config
+opencode.json
+
+# AI assistant workspace
+/AGENTS.md
+/Agents/
