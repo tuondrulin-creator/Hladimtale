@@ -49,3 +49,5 @@ Je to pod otevřenou licencí, takže si s tím můžeme dělat co chceme!
 3. Ověřte to, že to funguje tak jak má a hlavně, že to chápete, co to vzniklo za stvoření na vašem počítači.
 4. Nahrajte na Github a udělejte PR, klidně i přes Github.bat, když už jste v tom terminálu, nebo ta věc to může udělat za vás, ale nedoporučuji.
 5. Přiznejte to i tak pro pohodu a chill ve vašem PR. (Dodatek: dokumentace úžasných slov jako "nenasmsmrtí" je povolena)
+
+A Karla tím nemyslím, ten ať odpočívá a Pepa také https://www.karelbot.cz/ 
